@@ -9,14 +9,14 @@ lang: ja
 
 ## 日本語
 
-**Pegwise プライバシーポリシー**（最終更新日 2026-12-14）
+**Pegwise プライバシーポリシー**（最終更新日 2026-12-25）
 
 1. **マイクの音声**: チューニングのために iPhone のマイクを使います。音声はこの iPhone の中だけで解析し、録音・保存・送信は一切しません。
 2. **アカウント・広告**: アカウント登録はありません。広告も、広告用の識別子（IDFA）も使いません。ほかのアプリや Web サイトをまたいだ追跡はしません。
 3. **利用状況**: アプリを改善するため、次のような操作の記録を、この端末で作るランダムな ID と一緒に送ります（名前やメールアドレスとは結び付きません）。設定でいつでもオフにできます（5.）。
    - 内容: 起動、チューニングの開始・完了、楽器の種類、Pro 画面の表示や購入の結果。
    - 値: 決まった選択肢か、「15〜60 秒」のような範囲だけです。
-   - 一緒に送るもの: アプリのバージョン・ビルド番号・ビルドの種類、OS の名前とバージョン、端末の機種、アプリの言語、集計に使うライブラリの名前とバージョン、記録の日時、この端末で作るランダムな ID。
+   - 一緒に送るもの: アプリのバージョン・ビルド番号・ビルドの種類、OS の名前とバージョン、端末の機種、アプリの言語、集計に使うライブラリの名前とバージョン、記録の日時、この端末で作るランダムな ID、記録の形式の版、購入の確認に使う App Store の環境（本番・テスト・不明）。
    - 送らないもの: 名前・メールアドレス・位置情報・音声・ピッチの記録。
    - 送信先: PostHog（米国）。IP アドレスを保存しない設定にしています。
 4. **クラッシュレポート**: アプリが異常終了したとき、原因調査のための技術情報を送ります。設定でいつでもオフにできます（5.）。クラッシュのない利用の割合を数えるためのアプリの利用（セッション）の記録と、使用中のアプリを iOS が終了させたときの記録も、この端末でクラッシュレポート用に作るランダムな ID と一緒に送ります。
@@ -34,7 +34,7 @@ lang: ja
 
 ## English
 
-**Pegwise Privacy Policy** (last updated 2026-12-14)
+**Pegwise Privacy Policy** (last updated 2026-12-25)
 
 1. **Microphone audio.** The app uses your iPhone's microphone to tune. Sound is analyzed on this iPhone only. It is
    never recorded, stored or sent anywhere.
@@ -46,8 +46,9 @@ lang: ja
      screen, and how a purchase ended.
    - Values: only fixed choices or ranges such as "15–60 seconds".
    - Sent with them: the app version, build number and build type, the OS name and version, the device model, the app
-     language, the name and version of the analytics library, the time of each record, and a random ID created on
-     this device.
+     language, the name and version of the analytics library, the time of each record, a random ID created on
+     this device, the record format version, and the App Store environment used to check purchases (production, test
+     or unknown).
    - Never sent: your name, email, location, audio or pitch recordings.
    - Service: PostHog (United States), configured not to store IP addresses.
 4. **Crash reports.** When the app crashes, it sends technical information to find the cause. You can turn this
